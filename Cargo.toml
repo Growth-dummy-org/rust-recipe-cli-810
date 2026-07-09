@@ -1,0 +1,6 @@
+[package]
+name = "rust-recipe-cli-810"
+version = "0.1.1"
+edition = "2021"
+
+[dependencies]
